@@ -44,7 +44,7 @@ Act as an experienced Python programmer. Develop a Student Performance Analyzer 
 Act as a professional Python developer. Create a Student Performance Analyzer program. Include input validation, average calculation, grade assignment, and output display. Identify bugs, optimize the code, explain complexity, and generate unit test cases.
 
 ## Program
-'''py
+```py
 
     # Student Performance Analyzer
 
@@ -80,7 +80,7 @@ Act as a professional Python developer. Create a Student Performance Analyzer pr
     ).split()))
 
     analyze_performance(name, marks)
-'''
+```
 
 ## Sample Output
 
